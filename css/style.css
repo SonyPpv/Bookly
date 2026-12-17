@@ -266,10 +266,10 @@ button:focus-visible {
 	background-position: center;}
 
 .collection_classics {
-	background-image: url("img/collection-classics.png");}
+	background-image: url("../img/collection-classics.png");}
 
 .collection_horror {
-	background-image: url("img/collection-horror.png");}
+	background-image: url("../img/collection-horror.png");}
 
 .collection_caption {
 	padding: 8px 16px;
