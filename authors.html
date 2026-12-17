@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Авторы — Bookly</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <link rel="stylesheet" href="css/authors.css">
+</head>
+<body>
+
+  <header class="header" data-bs-theme="dark">
+    <div class="container">
+      <nav class="navbar navbar-expand-lg header_navbar">
+        <a class="navbar-brand header_logo" href="index.html">
+          <span class="header_logo_text">Bookly</span>
+          <img src="img/star.svg" alt="" width="24" height="24">
+        </a>
+ 
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Открыть меню">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+          <ul class="navbar-nav header_nav">
+            <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+            <li class="nav-item"><a class="nav-link">Каталог</a></li>
+            <li class="nav-item"><a class="nav-link">Подборки</a></li>
+            <li class="nav-item"><a class="nav-link" href="authors.html" aria-current="page">Авторы</a></li>
+            <li class="nav-item"><a class="nav-link" href="library.html">Моя библиотека</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="authors">
+    <div class="container">
+
+      <h1 class="page_title">Авторы</h1>
+
+
+      <div class="input-group mt-3">
+        <input class="form-control authors_input" type="search" placeholder="Имя автора" aria-label="Поиск автора">
+        <button class="btn authors_btn" type="button">Поиск →</button>
+      </div>
+
+      <div class="row g-3 mt-0 mb-3">
+
+        <div class="col-12 col-sm-auto">
+          <div class="dropdown authors_sort">
+            <button class="btn sort_toggle dropdown-toggle w-100" type="button">Сортировать</button>
+            <ul class="dropdown-menu sort_menu w-100"></ul>
+          </div>
+        </div>
+
+        <div class="col-12 col-lg d-flex justify-content-lg-end">
+          <div class="alphabet d-flex flex-wrap flex-xl-nowrap p-1"></div>
+        </div>
+      </div>
+
+      <ul class="row authors_list">
+          <li class="col-12 col-md-6 col-xl-4 author_item">
+            <article class="author h-100">
+              <img class="author_img" src="img/author-pushkin.png" alt="Александр Пушкин">
+              <div class="author_info">
+                <h2 class="author_name">Александр Пушкин</h2>
+                <p class="author_years">1799–1837</p>
+                <p class="author_genres">Поэзия, роман в стихах, проза, драма</p>
+              </div>
+            </article>
+          </li>
+          <li class="col-12 col-md-6 col-xl-4 author_item">
+            <article class="author h-100">
+              <img class="author_img" src="img/author-dostoevsky.png" alt="Фёдор Достоевский">
+              <div class="author_info">
+                <h2 class="author_name">Фёдор Достоевский</h2>
+                <p class="author_years">1821–1881</p>
+                <p class="author_genres">Психологический роман, философская проза</p>
+              </div>
+            </article>
+          </li>
+          <li class="col-12 col-md-6 col-xl-4 author_item">
+            <article class="author h-100">
+              <img class="author_img" src="img/author-tolstoy.png" alt="Лев Толстой">
+              <div class="author_info">
+                <h2 class="author_name">Лев Толстой</h2>
+                <p class="author_years">1828–1910</p>
+                <p class="author_genres">Роман-эпопея, реализм</p>
+              </div>
+            </article>
+          </li>
+          <li class="col-12 col-md-6 col-xl-4 author_item">
+            <article class="author h-100">
+              <img class="author_img" src="img/author-bulgakov.png" alt="Михаил Булгаков">
+              <div class="author_info">
+                <h2 class="author_name">Михаил Булгаков</h2>
+                <p class="author_years">1891–1940</p>
+                <p class="author_genres">Мистика, сатира, философский роман</p>
+              </div>
+            </article>
+          </li>
+          <li class="col-12 col-md-6 col-xl-4 author_item">
+            <article class="author h-100">
+              <img class="author_img" src="img/author-chekhov.png" alt="Антон Чехов">
+              <div class="author_info">
+                <h2 class="author_name">Антон Чехов</h2>
+                <p class="author_years">1860–1904</p>
+                <p class="author_genres">Рассказ, повесть, драматургия</p>
+              </div>
+            </article>
+          </li>
+          <li class="col-12 col-md-6 col-xl-4 author_item">
+            <article class="author h-100">
+              <img class="author_img" src="img/author-gogol.png" alt="Николай Гоголь">
+              <div class="author_info">
+                <h2 class="author_name">Николай Гоголь</h2>
+                <p class="author_years">1809–1852</p>
+                <p class="author_genres">Сатира, гротеск, мистика, драма</p>
+              </div>
+            </article>
+          </li>
+          <li class="col-12 col-md-6 col-xl-4 author_item">
+            <article class="author h-100">
+              <img class="author_img" src="img/author-shakespeare.png" alt="Уильям Шекспир">
+              <div class="author_info">
+                <h2 class="author_name">Уильям Шекспир</h2>
+                <p class="author_years">1564–1616</p>
+                <p class="author_genres">Трагедия, комедия, историческая хроника, сонеты</p>
+              </div>
+            </article>
+          </li>
+          <li class="col-12 col-md-6 col-xl-4 author_item">
+            <article class="author h-100">
+              <img class="author_img" src="img/author-christie.png" alt="Агата Кристи">
+              <div class="author_info">
+                <h2 class="author_name">Агата Кристи</h2>
+                <p class="author_years">1890–1976</p>
+                <p class="author_genres">Детектив, криминальный роман, пьеса</p>
+              </div>
+            </article>
+          </li>
+          <li class="col-12 col-md-6 col-xl-4 author_item">
+            <article class="author h-100">
+              <img class="author_img" src="img/author-hemingway.png" alt="Эрнест Хемингуэй">
+              <div class="author_info">
+                <h2 class="author_name">Эрнест Хемингуэй</h2>
+                <p class="author_years">1899–1961</p>
+                <p class="author_genres">Реализм, военная проза, повесть-притча</p>
+              </div>
+            </article>
+          </li>
+          <li class="col-12 col-md-6 col-xl-4 author_item">
+            <article class="author h-100">
+              <img class="author_img" src="img/author-bradbury.png" alt="Рэй Брэдбери">
+              <div class="author_info">
+                <h2 class="author_name">Рэй Брэдбери</h2>
+                <p class="author_years">1920–2012</p>
+                <p class="author_genres">Научная фантастика, фэнтези, антиутопия</p>
+              </div>
+            </article>
+          </li>
+          <li class="col-12 col-md-6 col-xl-4 author_item">
+            <article class="author h-100">
+              <img class="author_img" src="img/author-orwell.png" alt="Джордж Оруэлл">
+              <div class="author_info">
+                <h2 class="author_name">Джордж Оруэлл</h2>
+                <p class="author_years">1903–1950</p>
+                <p class="author_genres">Антиутопия, политическая сатира</p>
+              </div>
+            </article>
+          </li>
+          <li class="col-12 col-md-6 col-xl-4 author_item">
+            <article class="author h-100">
+              <img class="author_img" src="img/author-kafka.png" alt="Франц Кафка">
+              <div class="author_info">
+                <h2 class="author_name">Франц Кафка</h2>
+                <p class="author_years">1883–1924</p>
+                <p class="author_genres">Экзистенциальная проза, абсурд, фантастика</p>
+              </div>
+            </article>
+          </li>
+      </ul>
+
+      <p class="authors_empty" hidden>Ничего не найдено. Измените запрос или нажмите «Все».</p>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer_top">
+        <div class="row g-4">
+          <div class="col-12 col-md-auto">
+            <div class="footer_logo">
+              <span class="footer_logo_text">Bookly</span>
+              <img src="img/star.svg" alt="" width="16" height="16">
+            </div>
+          </div>
+          <div class="col-12 col-md-auto">
+            <nav>
+              <p class="footer_title">Навигация</p>
+              <ul class="footer_nav">
+                <li><a href="index.html">Главная</a></li>
+                <li><a>Каталог книг</a></li>
+                <li><a>Подборки</a></li>
+                <li><a href="authors.html">Авторы</a></li>
+                <li><a href="library.html">Моя библиотека</a></li>
+              </ul>
+            </nav>
+          </div>
+        </div>
+      </div>
+      <p class="footer_copy">Dezign by Попова Софья © 2026</p>
+    </div>
+  </footer>
+	
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/authors.js"></script>
+
+</body>
+</html>

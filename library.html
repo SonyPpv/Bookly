@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Моя библиотека - Bookly</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/library.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <div class="header_inner">
+        <div class="header_logo">
+          <span class="header_logo_text">Bookly</span>
+          <img src="img/star.svg" alt="" width="24" height="24">
+        </div>
+        <nav>
+          <ul class="header_nav">
+            <li><a href="index.html">Главная</a></li>
+            <li><a>Каталог</a></li>
+            <li><a>Подборки</a></li>
+            <li><a href="authors.html">Авторы</a></li>
+            <li><a href="library.html" aria-current="page">Моя библиотека</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="library">
+      <div class="container">
+        <h1 class="library_title">Моя библиотека</h1>
+
+        <div class="library_toolbar">
+          <p class="library_count">12 сохранено</p>
+
+          <details class="sort">
+            <summary class="sort_btn">Сортировать ↓</summary>
+            <ul class="sort_list">
+              <li><button class="sort_option" type="button">По популярности</button></li>
+              <li><button class="sort_option" type="button">По оценке</button></li>
+              <li><button class="sort_option" type="button">По количеству страниц</button></li>
+              <li><button class="sort_option" type="button">От новых к старым</button></li>
+              <li><button class="sort_option" type="button">От старых к новым</button></li>
+              <li><button class="sort_option" type="button">А-Я</button></li>
+              <li><button class="sort_option" type="button">Я-А</button></li>
+            </ul>
+          </details>
+        </div>
+
+        <ul class="library_grid">
+          <li class="book">
+            <img class="book_img" src="img/cover-thief.png" alt="Книжный вор">
+            <div class="book_info">
+              <h2 class="book_name">Книжный вор</h2>
+              <p class="book_author">Мартин Зузак</p>
+              <p class="book_year">1990</p>
+            </div>
+          </li>
+          <li class="book">
+            <img class="book_img" src="img/cover-onegin.png" alt="Евгений Онегин">
+            <div class="book_info">
+              <h2 class="book_name">Евгений Онегин</h2>
+              <p class="book_author">Александр Пушкин</p>
+              <p class="book_year">1823–1831</p>
+            </div>
+          </li>
+          <li class="book">
+            <img class="book_img" src="img/cover-master.png" alt="Мастер и Маргарита">
+            <div class="book_info">
+              <h2 class="book_name">Мастер и Маргарита</h2>
+              <p class="book_author">Михаил Булгаков</p>
+              <p class="book_year">1937</p>
+            </div>
+          </li>
+          <li class="book">
+            <img class="book_img" src="img/cover-1984.png" alt="1984">
+            <div class="book_info">
+              <h2 class="book_name">1984</h2>
+              <p class="book_author">Джордж Оруэлл</p>
+              <p class="book_year">1949</p>
+            </div>
+          </li>
+          <li class="book">
+            <img class="book_img" src="img/cover-dracula.png" alt="Дракула">
+            <div class="book_info">
+              <h2 class="book_name">Дракула</h2>
+              <p class="book_author">Брэм Стокер</p>
+              <p class="book_year">1897</p>
+            </div>
+          </li>
+          <li class="book">
+            <img class="book_img" src="img/cover-crime.png" alt="Преступление и наказание">
+            <div class="book_info">
+              <h2 class="book_name">Преступление и наказание</h2>
+              <p class="book_author">Фёдор Достоевский</p>
+              <p class="book_year">1867</p>
+            </div>
+          </li>
+          <li class="book">
+            <img class="book_img" src="img/cover-raven.png" alt="Ворон">
+            <div class="book_info">
+              <h2 class="book_name">Ворон</h2>
+              <p class="book_author">Эдгар Аллан По</p>
+              <p class="book_year">1845</p>
+            </div>
+          </li>
+          <li class="book">
+            <img class="book_img" src="img/cover-farm.png" alt="Скотный двор">
+            <div class="book_info">
+              <h2 class="book_name">Скотный двор</h2>
+              <p class="book_author">Джордж Оруэлл</p>
+              <p class="book_year">1945</p>
+            </div>
+          </li>
+          <li class="book">
+            <img class="book_img" src="img/cover-burma.png" alt="Дни в Бирме">
+            <div class="book_info">
+              <h2 class="book_name">Дни в Бирме</h2>
+              <p class="book_author">Джордж Оруэлл</p>
+              <p class="book_year">1934</p>
+            </div>
+          </li>
+          <li class="book">
+            <img class="book_img" src="img/cover-shining.png" alt="Сияние">
+            <div class="book_info">
+              <h2 class="book_name">Сияние</h2>
+              <p class="book_author">Стивен Кинг</p>
+              <p class="book_year">1977</p>
+            </div>
+          </li>
+          <li class="book">
+            <img class="book_img" src="img/cover-ten.png" alt="Десять негритят">
+            <div class="book_info">
+              <h2 class="book_name">Десять негритят</h2>
+              <p class="book_author">Агата Кристи</p>
+              <p class="book_year">1939</p>
+            </div>
+          </li>
+          <li class="book">
+            <img class="book_img" src="img/cover-oldman.png" alt="Старик и море">
+            <div class="book_info">
+              <h2 class="book_name">Старик и море</h2>
+              <p class="book_author">Эрнест Хемингуэй</p>
+              <p class="book_year">1952</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer_inner">
+        <div class="footer_logo">
+          <span class="footer_logo_text">Bookly</span>
+          <img src="img/star.svg" alt="" width="16" height="16">
+        </div>
+        <nav>
+          <p class="footer_title">Навигация</p>
+          <ul class="footer_nav">
+            <li><a href="index.html">Главная</a></li>
+            <li><a>Каталог книг</a></li>
+            <li><a>Подборки</a></li>
+            <li><a href="authors.html">Авторы</a></li>
+            <li><a href="library.html" aria-current="page">Моя библиотека</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="footer_copy">Dezign by Попова Софья © 2026</p>
+    </div>
+  </footer>
+
+</body>
+</html>

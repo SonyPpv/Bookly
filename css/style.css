@@ -1,0 +1,344 @@
+@font-face {
+	font-family: "Bounded";
+	src: url("fonts/Bounded-Regular.ttf") format("truetype");
+	font-weight: 400;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: "Bounded";
+	src: url("fonts/Bounded-Bold.ttf") format("truetype");
+	font-weight: 700;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: "Europeana One";
+	src: url("fonts/EuropeanaOne.ttf") format("truetype");
+	font-weight: 400;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: "Etude Noire";
+	src: url("fonts/EtudeNoire-Light.ttf") format("truetype");
+	font-weight: 300;
+	font-style: normal;}
+* {box-sizing: border-box;}
+body {
+	margin: 0;
+	font-family: "Etude Noire", sans-serif;
+	font-weight: 300;
+	color: #010202;
+	background: #fff;}
+
+img {
+	display: block;
+	max-width: 100%;
+	height: auto;}
+
+h1,h2,h3,p,ul {
+	margin: 0;
+	padding: 0;}
+
+ul {
+	list-style: none;}
+
+.container {
+	width: 100%;
+	max-width: 1408px;
+	margin-inline: auto;
+	padding-inline: 24px;}
+
+.header {
+	padding-top: 24px;
+	background: #010202;
+	color: #fff;}
+
+.header_inner {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px 48px;
+	padding-block: 16px;
+	border-top: 1px solid #fff;
+	border-bottom: 1px solid #fff;}
+
+.header_logo {display: flex;
+	align-items: flex-start;
+	gap: 8px;}
+
+.header_logo_text {
+	font-family: "Bounded", sans-serif;
+	font-weight: 700;
+	font-size: 48px;
+	line-height: 1;
+	text-transform: uppercase;}
+
+.header_nav {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 24px;}
+
+.header_nav li {
+	font-family: "Bounded", sans-serif;
+	font-weight: 700;
+	font-size: 16px;
+	text-transform: uppercase;}
+
+.header_nav a {
+	color: inherit;
+	text-decoration: none;}
+
+a:focus-visible,
+input:focus-visible,
+button:focus-visible {
+	outline: 2px solid #fff;
+	outline-offset: 4px;}
+
+.hero {
+	background: #010202;
+	color: #fff;
+	padding-bottom: 24px;}
+
+.hero_layout {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 24px;
+	padding-top: 56px;}
+
+.hero_content {flex: 2 1 504px;min-width: 0;}
+
+.hero_media {
+	flex: 0 1 500px;
+	min-width: 0;
+	align-self: flex-start;	
+}
+
+.hero_media img {
+	width: 100%;
+	height: auto;}
+
+.hero_title {
+	font-family: "Europeana One", sans-serif;
+	font-weight: 400;
+	font-size: clamp(64px, 10vw, 192px);
+	line-height: 0.95;
+	text-transform: uppercase;}
+
+.hero_title span {display: block;}
+
+.hero_red {
+	color: #BC181B;
+	white-space: nowrap;}
+
+.hero_text {
+	margin-top: 56px;
+	font-size: 24px;
+	line-height: 2;}
+
+.hero_search {
+	display: flex;
+	margin-top: 56px;
+	margin-bottom: 40px;}
+
+.hero_input {
+	flex: 1;
+	min-width: 0;
+	height: 64px;
+	padding: 0 24px;
+	border: 0;
+	background: #fff;
+	font-family: "Etude Noire", sans-serif;
+	font-weight: 300;
+	font-size: 16px;}
+
+.hero_btn {
+	height: 64px;
+	padding: 0 32px;
+	border: 0;
+	background: #BC181B;
+	color: #fff;
+	font-family: "Bounded", sans-serif;
+	font-weight: 700;
+	font-size: 16px;
+	text-transform: uppercase;}
+
+.hero_btn:hover {
+	background: #fff;
+	color: #010202;}
+
+.hero_btn:active {
+	background: #010202;
+	color: #BC181B;
+	outline: 2px solid #BC181B;}
+
+
+.section {
+	padding-top: 40px;}
+
+.section_title {
+	margin-bottom: 16px;
+	padding-top: 16px;
+	border-top: 1px solid #010202;
+	font-family: "Europeana One", sans-serif;
+	font-weight: 400;
+	font-size: 48px;
+	text-transform: uppercase;}
+
+
+.books_list {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 20px;}
+
+.book {
+	flex: 1 1 304px;
+	max-width: 440px;
+	min-width: 0;
+	min-height: 540px;
+	display: flex;
+	flex-direction: column;
+	padding: 16px;
+	background: #010202;
+	color: #fff;}
+
+.book:hover {
+	opacity: 0.85;}
+
+.book:active {
+	opacity: 0.7;}
+
+.book_img {
+	flex: 1;
+	min-height: 0;
+	width: 100%;
+	object-fit: cover;}
+
+.book_info {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	margin-top: 16px;
+	padding-top: 16px;
+	border-top: 1px solid #fff;}
+
+.book_name {
+	font-family: "Europeana One", sans-serif;
+	font-weight: 400;
+	font-size: 24px;
+	text-transform: uppercase;}
+
+.book_author {
+	font-size: 16px;}
+
+.book_year {
+	margin-top: 24px;
+	font-size: 16px;}
+
+.collections_list {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 20px;}
+
+.collection {
+	flex: 1 1 304px;
+	max-width: 670px;
+	min-width: 0;
+	height: 380px;
+	display: flex;
+	padding: 16px;
+	background: #010202;}
+
+.collection:hover {opacity: 0.85;}
+
+.collection:active {opacity: 0.7;}
+
+.collection_img {
+	flex: 1;
+	display: flex;
+	align-items: flex-end;
+	padding: 24px;
+	background-color: #BC181B;
+	background-size: cover;
+	background-position: center;}
+
+.collection_classics {
+	background-image: url("img/collection-classics.png");}
+
+.collection_horror {
+	background-image: url("img/collection-horror.png");}
+
+.collection_caption {
+	padding: 8px 16px;
+	background: rgba(1, 2, 2, 0.5);
+	color: #fff;}
+
+.collection_name {
+	font-family: "Europeana One", sans-serif;
+	font-weight: 400;
+	font-size: 24px;
+	text-transform: uppercase;}
+
+.collection_count {font-size: 16px;}
+
+.footer {
+	margin-top: 80px;
+	background: #010202;
+	color: #fff;}
+
+.footer_inner {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 24px 48px;
+	padding-block: 24px;
+	border-top: 1px solid #fff;}
+
+.footer_logo {
+	display: flex;
+	align-items: flex-start;
+	gap: 8px;}
+
+.footer_logo_text {
+	font-family: "Bounded", sans-serif;
+	font-weight: 700;
+	font-size: 32px;
+	line-height: 1;
+	text-transform: uppercase;}
+
+.footer_title {
+	margin-bottom: 8px;
+	font-size: 16px;
+	text-transform: uppercase;
+	color: #BC181B;}
+
+.footer_nav {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;}
+
+.footer_nav li {
+	font-family: "Bounded", sans-serif;
+	font-weight: 700;
+	font-size: 16px;
+	text-transform: uppercase;}
+
+.footer_nav a {
+	color: inherit;
+	text-decoration: none;}
+
+.footer_nav a:hover,
+.header_nav a:hover {
+	color: #BC181B;}
+
+.footer_nav a:active,
+.header_nav a:active {
+	color: #fff;
+	text-decoration: underline;}
+
+.footer_copy {
+	padding-block: 16px 32px;
+	border-top: 1px solid #fff;
+	font-size: 16px;}

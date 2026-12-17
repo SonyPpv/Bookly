@@ -1,0 +1,218 @@
+
+body {
+	line-height: normal;
+}
+
+.header_navbar {
+	--bs-navbar-padding-x: 0;
+	--bs-navbar-padding-y: 16px;
+	--bs-navbar-color: #fff;
+	--bs-navbar-hover-color: #BC181B;
+	--bs-navbar-active-color: #fff;
+	--bs-navbar-brand-color: #fff;
+	--bs-navbar-brand-hover-color: #fff;
+	border-top: 1px solid #fff;
+	border-bottom: 1px solid #fff;}
+
+.header .navbar-brand {
+	margin: 0;
+	padding: 0;}
+
+.header {
+	padding-bottom: 48px;}
+
+.header .header_logo_text {
+	font-family: "Bounded", sans-serif;
+	font-weight: 700;
+	font-size: 48px;
+	line-height: 1;
+	text-transform: uppercase;}
+
+.header .nav-link {
+	font-family: "Bounded", sans-serif;
+	font-weight: 700;
+	font-size: 16px;
+	line-height: normal;
+	text-transform: uppercase;}
+
+.authors {
+	padding-top: 40px;}
+
+.page_title {
+	padding-bottom: 16px;
+	border-bottom: 1px solid #010202;
+	font-family: "Europeana One", sans-serif;
+	font-weight: 400;
+	font-size: clamp(48px, 8vw, 128px);
+	line-height: 1;
+	text-transform: uppercase;
+	overflow-wrap: anywhere;}
+
+.authors :focus-visible {
+	outline: 2px solid #BC181B;
+	outline-offset: 4px;
+	box-shadow: none;}
+
+.authors_input {
+	height: 56px;
+	padding: 0 24px;
+	border: 1px solid #010202;
+	border-radius: 0;
+	font-family: "Etude Noire", sans-serif;
+	font-weight: 300;
+	font-size: 16px;
+	color: #010202;}
+
+.authors .form-control:focus {
+	border-color: #010202;
+	box-shadow: none;}
+
+.authors_btn {
+	--bs-btn-padding-x: 32px;
+	--bs-btn-padding-y: 0;
+	--bs-btn-border-radius: 0;
+	--bs-btn-font-family: "Bounded", sans-serif;
+	--bs-btn-font-size: 16px;
+	--bs-btn-font-weight: 700;
+	--bs-btn-color: #fff;
+	--bs-btn-bg: #BC181B;
+	--bs-btn-border-color: #BC181B;
+	--bs-btn-hover-color: #010202;
+	--bs-btn-hover-bg: #fff;
+	--bs-btn-hover-border-color: #010202;
+	--bs-btn-active-color: #BC181B;
+	--bs-btn-active-bg: #010202;
+	--bs-btn-active-border-color: #010202;
+	height: 56px;
+	text-transform: uppercase;}
+
+.authors_sort {
+	width: 320px;
+	max-width: 100%;}
+
+.sort_toggle {
+	--bs-btn-padding-x: 16px;
+	--bs-btn-padding-y: 16px;
+	--bs-btn-border-radius: 0;
+	--bs-btn-font-family: "Bounded", sans-serif;
+	--bs-btn-font-size: 16px;
+	--bs-btn-font-weight: 700;
+	--bs-btn-color: #010202;
+	--bs-btn-bg: #fff;
+	--bs-btn-border-color: #010202;
+	--bs-btn-hover-color: #fff;
+	--bs-btn-hover-bg: #010202;
+	--bs-btn-hover-border-color: #010202;
+	--bs-btn-active-color: #fff;
+	--bs-btn-active-bg: #BC181B;
+	--bs-btn-active-border-color: #BC181B;
+	text-transform: uppercase;}
+
+.sort_toggle.show {
+	background: #fff;
+	color: #010202;
+	border-color: #010202;}
+
+.sort_toggle::after {
+	margin-left: 8px;
+	vertical-align: baseline;
+	border: 0;
+	content: "↓";}
+
+.sort_toggle.show::after {
+	content: "↑";}
+
+.sort_menu {
+	--bs-dropdown-padding-y: 0;
+	--bs-dropdown-spacer: 0;
+	--bs-dropdown-min-width: 0;
+	--bs-dropdown-border-radius: 0;
+	--bs-dropdown-border-color: #010202;
+	--bs-dropdown-bg: #fff;
+	--bs-dropdown-link-color: #010202;
+	--bs-dropdown-link-hover-color: #fff;
+	--bs-dropdown-link-hover-bg: #010202;
+	--bs-dropdown-link-active-color: #fff;
+	--bs-dropdown-link-active-bg: #BC181B;
+	--bs-dropdown-item-padding-x: 16px;
+	--bs-dropdown-item-padding-y: 16px;}
+
+.sort_menu .dropdown-item {
+	text-align: center;
+	font-family: "Bounded", sans-serif;
+	font-weight: 700;
+	font-size: 16px;
+	text-transform: uppercase;
+	white-space: normal;}
+
+.sort_menu li + li .dropdown-item {
+	border-top: 1px solid #010202;}
+
+.alphabet {
+	border: 1px solid #010202;}
+
+.alphabet_btn {
+	padding: 4px 6px;
+	border: 0;
+	background: transparent;
+	color: #BC181B;
+	font-family: "Bounded", sans-serif;
+	font-weight: 400;
+	font-size: 12px;
+	line-height: 1;}
+
+.alphabet_btn:hover {
+	background: #010202;
+	color: #fff;}
+
+.alphabet_btn:active,
+.alphabet_btn.is-active {
+	background: #BC181B;
+	color: #fff;}
+
+.authors_list {
+	--bs-gutter-x: 20px;
+	--bs-gutter-y: 20px;}
+
+.author {
+	padding: 16px;
+	background: #010202;
+	color: #fff;}
+
+.author:hover {
+	opacity: 0.85;}
+
+.author:active {
+	opacity: 0.7;}
+
+.author_img {
+	width: 100%;
+	aspect-ratio: 6 / 5;
+	object-fit: cover;}
+
+
+.author_info {
+	margin-top: 16px;
+	padding-top: 16px;
+	border-top: 1px solid #fff;}
+
+.author_name {
+	font-family: "Europeana One", sans-serif;
+	font-weight: 400;
+	font-size: 24px;}
+
+.author_years {
+	margin-top: 8px;
+	font-size: 16px;}
+
+.author_genres {
+	margin-top: 24px;
+	font-size: 16px;}
+
+.footer_top {
+	padding-block: 24px;
+	border-top: 1px solid #fff;}
+
+.authors_empty {
+	padding-block: 24px;
+	font-size: 24px;}

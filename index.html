@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bookly - найди свою книгу</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <div class="header_inner">
+        <div class="header_logo">
+          <span class="header_logo_text">Bookly</span>
+          <img src="img/star.svg" alt="" width="24" height="24">
+        </div>
+        <nav>
+          <ul class="header_nav">
+            <li><a href="index.html" aria-current="page">Главная</a></li>
+            <li><a>Каталог</a></li>
+            <li><a>Подборки</a></li>
+            <li><a href="authors.html">Авторы</a></li>
+            <li><a href="library.html">Моя библиотека</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="container">
+        <div class="hero_layout">
+          <div class="hero_content">
+            <h1 class="hero_title">
+              <span>Найди</span>
+              <span class="hero_red">свою книгу</span>
+            </h1>
+          </div>
+          <div class="hero_media">
+            <img src="img/hero-book.png" alt="Рука держит раскрытую книгу">
+          </div>
+        </div>
+
+        <p class="hero_text">«Как из копеек составляются рубли, так и из крупинок прочитанного составляется знание».</p>
+
+        <form class="hero_search">
+          <input class="hero_input" type="search" placeholder="Название, автор или жанр" aria-label="Поиск книги">
+          <button class="hero_btn" type="button">Поиск</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section_title">Популярные книги</h2>
+        <ul class="books_list">
+          <li class="book">
+            <img class="book_img" src="img/cover-1984.png" alt="1984">
+            <div class="book_info">
+              <h3 class="book_name">1984</h3>
+              <p class="book_author">Джордж Оруэлл</p>
+              <p class="book_year">1949</p>
+            </div>
+          </li>
+          <li class="book">
+            <img class="book_img" src="img/cover-dracula.png" alt="Дракула">
+            <div class="book_info">
+              <h3 class="book_name">Дракула</h3>
+              <p class="book_author">Брэм Стокер</p>
+              <p class="book_year">1897</p>
+            </div>
+          </li>
+          <li class="book">
+            <img class="book_img" src="img/cover-crime.png" alt="Преступление и наказание">
+            <div class="book_info">
+              <h3 class="book_name">Преступление и наказание</h3>
+              <p class="book_author">Фёдор Достоевский</p>
+              <p class="book_year">1867</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section_title">Подборки дня</h2>
+        <ul class="collections_list">
+          <li class="collection">
+            <div class="collection_img collection_classics">
+              <div class="collection_caption">
+                <h3 class="collection_name">Любителям классики</h3>
+                <p class="collection_count">15 книг</p>
+              </div>
+            </div>
+          </li>
+          <li class="collection">
+            <div class="collection_img collection_horror" >
+              <div class="collection_caption">
+                <h3 class="collection_name">Пугающие истории</h3>
+                <p class="collection_count">20 книг</p>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section_title">Рекомендуем</h2>
+        <ul class="books_list">
+          <li class="book">
+            <img class="book_img" src="img/cover-master.png" alt="Мастер и Маргарита">
+            <div class="book_info">
+              <h3 class="book_name">Мастер и Маргарита</h3>
+              <p class="book_author">Михаил Булгаков</p>
+              <p class="book_year">1937</p>
+            </div>
+          </li>
+          <li class="book">
+            <img class="book_img" src="img/cover-farm.png" alt="Скотный двор">
+            <div class="book_info">
+              <h3 class="book_name">Скотный двор</h3>
+              <p class="book_author">Джордж Оруэлл</p>
+              <p class="book_year">1945</p>
+            </div>
+          </li>
+          <li class="book">
+            <img class="book_img" src="img/cover-burma.png" alt="Дни в Бирме">
+            <div class="book_info">
+              <h3 class="book_name">Дни в Бирме</h3>
+              <p class="book_author">Джордж Оруэлл</p>
+              <p class="book_year">1934</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer_inner">
+        <div class="footer_logo">
+          <span class="footer_logo_text">Bookly</span>
+          <img src="img/star.svg" alt="" width="16" height="16">
+        </div>
+        <nav>
+          <p class="footer_title">Навигация</p>
+          <ul class="footer_nav">
+            <li><a href="index.html">Главная</a></li>
+            <li><a>Каталог книг</a></li>
+            <li><a>Подборки</a></li>
+            <li><a href="authors.html">Авторы</a></li>
+            <li><a href="library.html">Моя библиотека</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="footer_copy">Dezign by Попова Софья © 2026</p>
+    </div>
+  </footer>
+
+</body>
+</html>
