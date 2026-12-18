@@ -47,7 +47,7 @@
 
 Назначение: понять принципы aдaптивнοcти во Flexbοx без использования множества медиа-запросов
 
-![](Aspose.Words.7f3f0b69-23d9-4724-b959-cf9921effd46.001.png)
+<img width="406" height="685" alt="image" src="https://github.com/user-attachments/assets/b6a3ba8c-24f9-4280-94dd-5f96ae6b78da" />
 
 Запись № 1 
 
@@ -67,7 +67,7 @@
 
 Назначение: Понять механику работы flexbox про сжатии
 
-![](Aspose.Words.7f3f0b69-23d9-4724-b959-cf9921effd46.002.png)
+<img width="738" height="253" alt="image" src="https://github.com/user-attachments/assets/5bae0330-5e4d-4669-94b8-1c757efd7988" />
 
 Запись 2 
 
@@ -75,7 +75,7 @@
 
 Приведи пример, как это применить к моим классам. hero\_content и .hero\_media,‎ чтобы они корректно переносились на новую строку (flex-wrap) и сжимались при уменьшении экрана
 
-![](Aspose.Words.7f3f0b69-23d9-4724-b959-cf9921effd46.003.png)
+<img width="574" height="503" alt="image" src="https://github.com/user-attachments/assets/eead5bbc-2093-4ac3-89bb-d96474092e33" />
 
 Запись 2.1
 
@@ -97,7 +97,7 @@
 
 Назначение: понять принцип работы grid-template-areas для создания сложней асимметричной раскладки.
 
-![](Aspose.Words.7f3f0b69-23d9-4724-b959-cf9921effd46.004.png)
+<img width="475" height="658" alt="image" src="https://github.com/user-attachments/assets/05d0235e-7ac4-4de5-8d71-1d58acaa8f65" />
 
 Запись 3 
 
@@ -115,7 +115,7 @@
 
 Назначение: выбрать между auto-fill и auto-fit для сетки книг в библиотеке
 
-![](Aspose.Words.7f3f0b69-23d9-4724-b959-cf9921effd46.005.png)
+<img width="481" height="554" alt="image" src="https://github.com/user-attachments/assets/2ee3bc83-8dc9-47ac-9b6f-471d8b3724e9" />
 
 Запись 4 
 
@@ -135,7 +135,7 @@
 
 Назначение: сгенерировать логику сортировки 
 
-![](Aspose.Words.7f3f0b69-23d9-4724-b959-cf9921effd46.006.png)
+<img width="503" height="679" alt="image" src="https://github.com/user-attachments/assets/3d9ce609-1589-40bf-b8f5-076879c3b020" />
 
 Запись 5 
 
@@ -153,7 +153,7 @@
 
 Назначение: скрипт для фильтрации по алфавиту.
 
-![](Aspose.Words.7f3f0b69-23d9-4724-b959-cf9921effd46.007.png)
+<img width="498" height="633" alt="image" src="https://github.com/user-attachments/assets/443c2f18-2cbd-41d4-b0b8-267891756090" />
 
 Запись 6 
 
